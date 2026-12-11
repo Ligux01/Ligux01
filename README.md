@@ -8,7 +8,9 @@ I'm a Computer Engineering student at Birzeit University. I have experience with
 
 ## Featured projects
 
+- [**Psychonauts-NX**](https://github.com/Ligux01/Psychonauts-nx) — A native Nintendo Switch port of Psychonauts (2005) using static recompilation.
 - [**Usage Metering and Quota Service**](https://github.com/Ligux01/Usage-Metering-and-Quota-Service) — A TypeScript API that tracks usage per account and user, enforces quotas, and prevents double-counting on retries.
+- [**Silent Hill 2 NX**](https://github.com/cutarev/sh2-nx) — I contributed to this native Nintendo Switch port of Silent Hill 2.
 - [**Operating System Process Simulation**](https://github.com/Ligux01/Operating-System-Process-Simulation) — A C simulator for CPU scheduling, resource allocation, and deadlock recovery.
 
 ## Tools I use
